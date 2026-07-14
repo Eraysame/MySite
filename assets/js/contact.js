@@ -1,0 +1,163 @@
+/**
+ * Portfolio — Contact Form Module
+ * Client-side validation with success/error feedback.
+ */
+
+import Utils from "./utils.js";
+
+const Contact = (() => {
+  "use strict";
+
+  const FORM_SELECTOR = "[data-contact-form]";
+  const SUCCESS_SELECTOR = "[data-form-success]";
+  const ERROR_SELECTOR = "[data-form-error]";
+
+  const rules = {
+    name: (v) => v.trim().length >= 2 || "Name must be at least 2 characters.",
+    email: (v) =>
+      /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) ||
+      "Please enter a valid email address.",
+    subject: (v) => v.trim().length >= 3 || "Subject must be at least 3 characters.",
+    message: (v) =>
+      v.trim().length >= 10 || "Message must be at least 10 characters.",
+  };
+
+  /**
+   * Show field-level error.
+   * @param {HTMLInputElement|HTMLTextAreaElement} field
+   * @param {string} message
+   */
+  const showFieldError = (field, message) => {
+    field.classList.add("is-invalid");
+    field.setAttribute("aria-invalid", "true");
+    const errorEl = field.parentElement.querySelector(".form-error");
+    if (errorEl) {
+      errorEl.textContent = message;
+      errorEl.classList.add("visible");
+      errorEl.id = `${field.id}-error`;
+      field.setAttribute("aria-describedby", errorEl.id);
+    }
+  };
+
+  /**
+   * Clear field error.
+   * @param {HTMLInputElement|HTMLTextAreaElement} field
+   */
+  const clearFieldError = (field) => {
+    field.classList.remove("is-invalid");
+    field.removeAttribute("aria-invalid");
+    field.removeAttribute("aria-describedby");
+    const errorEl = field.parentElement.querySelector(".form-error");
+    if (errorEl) {
+      errorEl.textContent = "";
+      errorEl.classList.remove("visible");
+    }
+  };
+
+  /**
+   * Validate a single field.
+   * @param {HTMLInputElement|HTMLTextAreaElement} field
+   * @returns {boolean}
+   */
+  const validateField = (field) => {
+    const rule = rules[field.name];
+    if (!rule) return true;
+
+    const result = rule(field.value);
+    if (result === true) {
+      clearFieldError(field);
+      return true;
+    }
+
+    showFieldError(field, result);
+    return false;
+  };
+
+  /**
+   * Show form-level alert.
+   * @param {"success"|"error"} type
+   * @param {HTMLElement} form
+   */
+  const showAlert = (type, form) => {
+    const successEl = form.querySelector(SUCCESS_SELECTOR);
+    const errorEl = form.querySelector(ERROR_SELECTOR);
+
+    if (type === "success") {
+      successEl?.classList.add("visible");
+      errorEl?.classList.remove("visible");
+    } else {
+      errorEl?.classList.add("visible");
+      successEl?.classList.remove("visible");
+    }
+  };
+
+  /**
+   * Hide all form alerts.
+   * @param {HTMLElement} form
+   */
+  const hideAlerts = (form) => {
+    form.querySelector(SUCCESS_SELECTOR)?.classList.remove("visible");
+    form.querySelector(ERROR_SELECTOR)?.classList.remove("visible");
+  };
+
+  /**
+   * Handle form submission.
+   * @param {Event} e
+   */
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    const form = e.target;
+    hideAlerts(form);
+
+    const fields = [...form.querySelectorAll("input, textarea")].filter(
+      (f) => f.name && rules[f.name]
+    );
+
+    let isValid = true;
+    fields.forEach((field) => {
+      if (!validateField(field)) isValid = false;
+    });
+
+    if (!isValid) {
+      showAlert("error", form);
+      const firstInvalid = form.querySelector(".is-invalid");
+      firstInvalid?.focus();
+      return;
+    }
+
+    /* Simulate successful submission — replace with real backend/API */
+    showAlert("success", form);
+    form.reset();
+    fields.forEach(clearFieldError);
+
+    const successEl = form.querySelector(SUCCESS_SELECTOR);
+    successEl?.focus();
+  };
+
+  /**
+   * Bind form events.
+   * @param {HTMLFormElement} form
+   */
+  const bindForm = (form) => {
+    form.addEventListener("submit", handleSubmit);
+
+    form.querySelectorAll("input, textarea").forEach((field) => {
+      field.addEventListener("blur", () => validateField(field));
+      field.addEventListener("input", () => {
+        if (field.classList.contains("is-invalid")) validateField(field);
+      });
+    });
+  };
+
+  /**
+   * Initialize contact module.
+   */
+  const init = () => {
+    const form = Utils.$(FORM_SELECTOR);
+    if (form) bindForm(form);
+  };
+
+  return { init };
+})();
+
+export default Contact;

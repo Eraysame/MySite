@@ -1,0 +1,92 @@
+<!-- Footer + UX chrome — copy into each page before closing </body> scripts -->
+
+<div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
+
+<div class="page-loader" data-page-loader role="status" aria-label="Loading">
+  <div class="page-loader-spinner" aria-hidden="true"></div>
+</div>
+
+<button
+  type="button"
+  class="back-to-top"
+  data-back-to-top
+  aria-label="Back to top"
+>
+  <i class="bi bi-arrow-up" aria-hidden="true"></i>
+</button>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="container-portfolio">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-brand-name">
+          <span class="navbar-p-brand-dot" aria-hidden="true"></span>
+          YourName
+        </a>
+        <p class="footer-brand-desc">
+          Software engineer building elegant, high-performance web applications.
+        </p>
+      </div>
+
+      <nav aria-label="Footer navigation">
+        <h2 class="footer-heading">Navigation</h2>
+        <ul class="footer-nav-list">
+          <li><a href="index.html" class="footer-nav-link">Home</a></li>
+          <li><a href="about.html" class="footer-nav-link">About</a></li>
+          <li><a href="projects.html" class="footer-nav-link">Projects</a></li>
+          <li><a href="contact.html" class="footer-nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-connect">
+        <h2 class="footer-heading">Connect</h2>
+        <div class="footer-social">
+          <a
+            href="https://github.com/yourusername"
+            class="footer-social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+          >
+            <i class="bi bi-github" aria-hidden="true"></i>
+          </a>
+          <a
+            href="https://linkedin.com/in/yourusername"
+            class="footer-social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+          >
+            <i class="bi bi-linkedin" aria-hidden="true"></i>
+          </a>
+          <a
+            href="https://twitter.com/yourusername"
+            class="footer-social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Twitter"
+          >
+            <i class="bi bi-twitter-x" aria-hidden="true"></i>
+          </a>
+          <a
+            href="mailto:hello@yourdomain.com"
+            class="footer-social-link"
+            aria-label="Email"
+          >
+            <i class="bi bi-envelope" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copyright">
+        &copy; 2026 <a href="index.html">Your Name</a>. All rights reserved.
+      </p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function(){try{var k='portfolio-theme';var v=localStorage.getItem(k);if(v){v=JSON.parse(v);document.documentElement.setAttribute('data-bs-theme',v);document.documentElement.classList.toggle('dark-mode',v==='dark');}}catch(e){}})();
+</script>

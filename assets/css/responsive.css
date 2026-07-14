@@ -1,0 +1,111 @@
+/* ==========================================================================
+   Responsive Styles
+   ========================================================================== */
+
+/* Mobile-first breakpoints aligned with Bootstrap 5.3 */
+/* sm: 576px | md: 768px | lg: 992px | xl: 1200px | xxl: 1400px */
+
+/* Typography scaling — aligned with typography.css */
+@media (min-width: 768px) {
+  h1 {
+    font-size: var(--font-size-4xl);
+  }
+
+  h2 {
+    font-size: var(--font-size-3xl);
+  }
+
+  h3 {
+    font-size: var(--font-size-2xl);
+  }
+
+  :root {
+    --section-padding-y: var(--space-24);
+    --section-padding-x: var(--space-6);
+  }
+}
+
+@media (min-width: 1200px) {
+  :root {
+    --section-padding-x: var(--space-8);
+  }
+}
+
+/* Responsive display utilities */
+@media (max-width: 575.98px) {
+  .d-sm-none {
+    display: none !important;
+  }
+}
+
+@media (min-width: 576px) {
+  .d-sm-block {
+    display: block !important;
+  }
+  .d-sm-flex {
+    display: flex !important;
+  }
+  .d-sm-none {
+    display: none !important;
+  }
+}
+
+@media (min-width: 768px) {
+  .d-md-block {
+    display: block !important;
+  }
+  .d-md-flex {
+    display: flex !important;
+  }
+  .d-md-none {
+    display: none !important;
+  }
+}
+
+@media (min-width: 992px) {
+  .d-lg-block {
+    display: block !important;
+  }
+  .d-lg-flex {
+    display: flex !important;
+  }
+  .d-lg-none {
+    display: none !important;
+  }
+}
+
+@media (min-width: 1200px) {
+  .d-xl-block {
+    display: block !important;
+  }
+  .d-xl-flex {
+    display: flex !important;
+  }
+  .d-xl-none {
+    display: none !important;
+  }
+}
+
+/* Responsive spacing */
+@media (max-width: 767.98px) {
+  .section {
+    padding-block: var(--space-12);
+  }
+
+  .container-portfolio {
+    padding-inline: var(--space-4);
+  }
+}
+
+/* Responsive text alignment */
+@media (max-width: 767.98px) {
+  .text-md-center {
+    text-align: center !important;
+  }
+}
+
+@media (min-width: 768px) {
+  .text-md-left {
+    text-align: left !important;
+  }
+}

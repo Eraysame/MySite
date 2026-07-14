@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <meta
+      name="description"
+      content="Projects — A collection of software engineering projects showcasing technical skills and creativity."
+    />
+    <meta name="author" content="Abdiqani I. Hussein" />
+    <meta name="robots" content="index, follow" />
+
+    <title>Projects | Abdiqani I. Hussein</title>
+
+    <script>
+      (function(){try{var k='portfolio-theme';var v=localStorage.getItem(k);if(v){v=JSON.parse(v);document.documentElement.setAttribute('data-bs-theme',v);document.documentElement.classList.toggle('dark-mode',v==='dark');}}catch(e){}})();
+    </script>
+
+    <link rel="canonical" href="https://eraysame.github.io/projects.html" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Projects | Abdiqani I. Hussein" />
+
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
+    />
+
+    <link rel="stylesheet" href="assets/css/variables.css" />
+    <link rel="stylesheet" href="assets/css/typography.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/navbar.css" />
+    <link rel="stylesheet" href="assets/css/projects.css" />
+    <link rel="stylesheet" href="assets/css/footer.css" />
+    <link rel="stylesheet" href="assets/css/ux.css" />
+    <link rel="stylesheet" href="assets/css/utilities.css" />
+    <link rel="stylesheet" href="assets/css/animations.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="navbar-p" id="navbar">
+      <nav
+        class="container-portfolio navbar-p-inner"
+        aria-label="Main navigation"
+      >
+        <a href="index.html" class="navbar-p-brand">
+          <span class="navbar-p-brand-dot" aria-hidden="true"></span>
+          Abdiqani
+        </a>
+
+        <button
+          class="navbar-p-toggle"
+          type="button"
+          data-nav-toggle
+          aria-expanded="false"
+          aria-controls="navbar-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+
+        <div class="navbar-p-collapse" id="navbar-menu" data-nav-collapse>
+          <ul class="navbar-p-nav">
+            <li><a href="index.html" class="navbar-p-link">Home</a></li>
+            <li><a href="about.html" class="navbar-p-link">About</a></li>
+            <li><a href="projects.html" class="navbar-p-link">Projects</a></li>
+            <li><a href="contact.html" class="navbar-p-link">Contact</a></li>
+          </ul>
+
+          <div class="navbar-p-actions">
+            <button
+              type="button"
+              class="btn-p btn-p-icon btn-p-ghost"
+              data-theme-toggle
+              aria-pressed="false"
+              aria-label="Switch to dark mode"
+            >
+              <i class="bi bi-moon-fill" aria-hidden="true"></i>
+            </button>
+            <a
+              href="resume/resume.pdf"
+              class="btn-p btn-p-outline btn-p-sm navbar-p-resume"
+              download
+            >
+              <i class="bi bi-download" aria-hidden="true"></i>
+              Resume
+            </a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content" class="page-inner" role="main">
+      <!-- Page Header -->
+      <header class="page-header container-portfolio">
+        <p class="text-caption page-header-label" data-aos="fade-up">
+          Portfolio
+        </p>
+        <h1 class="text-h1" data-aos="fade-up" data-aos-delay="100">
+          Featured Projects
+        </h1>
+        <p class="text-body page-header-desc" data-aos="fade-up" data-aos-delay="200">
+          A selection of work that showcases my approach to building scalable,
+          user-focused software across the full stack.
+        </p>
+      </header>
+
+      <section class="container-portfolio" aria-label="Project gallery">
+        <!-- Filters -->
+        <div
+          class="project-filters"
+          role="group"
+          aria-label="Filter projects by category"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <button
+            type="button"
+            class="project-filter-btn active"
+            data-project-filter="all"
+            aria-pressed="true"
+          >
+            All
+          </button>
+          <button
+            type="button"
+            class="project-filter-btn"
+            data-project-filter="web"
+            aria-pressed="false"
+          >
+            Web
+          </button>
+          <button
+            type="button"
+            class="project-filter-btn"
+            data-project-filter="backend"
+            aria-pressed="false"
+          >
+            Backend
+          </button>
+          <button
+            type="button"
+            class="project-filter-btn"
+            data-project-filter="ai"
+            aria-pressed="false"
+          >
+            AI
+          </button>
+          <button
+            type="button"
+            class="project-filter-btn"
+            data-project-filter="python"
+            aria-pressed="false"
+          >
+            Python
+          </button>
+          <button
+            type="button"
+            class="project-filter-btn"
+            data-project-filter="javascript"
+            aria-pressed="false"
+          >
+            JavaScript
+          </button>
+        </div>
+
+        <p class="project-results" data-project-count aria-live="polite">
+          6 projects
+        </p>
+
+        <!-- Gallery -->
+        <div class="project-gallery" data-project-gallery>
+          <!-- Project 1 — Featured -->
+          <article
+            class="project-card featured"
+            data-categories="web backend javascript"
+            data-tilt
+            data-aos="fade-up"
+            data-aos-delay="0"
+          >
+            <div class="project-card-media">
+              <div class="project-card-image">
+                <i class="bi bi-cart4" aria-hidden="true"></i>
+              </div>
+              <span class="project-card-featured">
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                Featured
+              </span>
+            </div>
+            <div class="project-card-body">
+              <h2 class="project-card-title">Custom Management System</h2>
+              <p class="project-card-desc">
+                A tailored internal operations and administration platform designed and built for Alihsan Company.
+                Streamlines business operations, handles tracking and reporting, and includes a comprehensive admin dashboard.
+              </p>
+              <div class="project-card-stack">
+                <span class="project-tech-badge project-tech-badge-accent">HTML5/CSS3</span>
+                <span class="project-tech-badge">JavaScript</span>
+                <span class="project-tech-badge">Database Design</span>
+              </div>
+              <div class="project-card-actions">
+                <a
+                  href="https://github.com/Eraysame/ecommerce"
+                  class="btn-p btn-p-ghost btn-p-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <i class="bi bi-github" aria-hidden="true"></i>
+                  GitHub
+                </a>
+                <a
+                  href="https://demo.example.com"
+                  class="btn-p btn-p-primary btn-p-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Live Demo
+                  <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 — Featured AI -->
+          <article
+            class="project-card featured"
+            data-categories="ai python backend"
+            data-tilt
+            data-aos="fade-up"
+            data-aos-delay="50"
+          >
+            <div class="project-card-media">
+              <div class="project-card-image">
+                <i class="bi bi-robot" aria-hidden="true"></i>
+              </div>
+              <span class="project-card-featured">
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                Featured
+              </span>
+            </div>
+            <div class="project-card-body">
+              <h2 class="project-card-title">AI Chat Assistant</h2>
+              <p class="project-card-desc">
+                Context-aware conversational AI with document ingestion, RAG
+                pipeline, and streaming responses. Built for enterprise knowledge
+                base queries.
+              </p>
+              <div class="project-card-stack">
+                <span class="project-tech-badge project-tech-badge-accent">Python</span>
+                <span class="project-tech-badge">FastAPI</span>
+                <span class="project-tech-badge">OpenAI</span>
+                <span class="project-tech-badge">LangChain</span>
+              </div>
+              <div class="project-card-actions">
+                <a
+                  href="https://github.com/Eraysame/ai-chat"
+                  class="btn-p btn-p-ghost btn-p-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <i class="bi bi-github" aria-hidden="true"></i>
+                  GitHub
+                </a>
+                <a
+                  href="https://demo.example.com/ai"
+                  class="btn-p btn-p-primary btn-p-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Live Demo
+                  <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 — Backend -->
+          <article
+            class="project-card"
+            data-categories="backend javascript"
+            data-tilt
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="project-card-media">
+              <div class="project-card-image">
+                <i class="bi bi-hdd-rack" aria-hidden="true"></i>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h2 class="project-card-title">Task Management API</h2>
+              <p class="project-card-desc">
+                RESTful API with JWT auth, role-based access, webhooks, and
+                comprehensive OpenAPI documentation. Deployed on AWS with
+                auto-scaling.
+              </p>
+              <div class="project-card-stack">
+                <span class="project-tech-badge project-tech-badge-accent">Node.js</span>
+                <span class="project-tech-badge">Express</span>
+                <span class="project-tech-badge">MongoDB</span>
+                <span class="project-tech-badge">Docker</span>
+              </div>
+              <div class="project-card-actions">
+                <a
+                  href="https://github.com/Eraysame/task-api"
+                  class="btn-p btn-p-ghost btn-p-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <i class="bi bi-github" aria-hidden="true"></i>
+                  GitHub
+                </a>
+                <a
+                  href="https://demo.example.com/api"
+                  class="btn-p btn-p-primary btn-p-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Live Demo
+                  <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 — Web -->
+          <article
+            class="project-card"
+            data-categories="web javascript"
+            data-tilt
+            data-aos="fade-up"
+            data-aos-delay="150"
+          >
+            <div class="project-card-media">
+              <div class="project-card-image">
+                <i class="bi bi-bar-chart-line" aria-hidden="true"></i>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h2 class="project-card-title">Analytics Dashboard</h2>
+              <p class="project-card-desc">
+                Real-time data visualization dashboard with custom charts,
+                filters, and export. Optimized rendering for datasets with 100K+
+                records.
+              </p>
+              <div class="project-card-stack">
+                <span class="project-tech-badge project-tech-badge-accent">React</span>
+                <span class="project-tech-badge">TypeScript</span>
+                <span class="project-tech-badge">Chart.js</span>
+                <span class="project-tech-badge">D3.js</span>
+              </div>
+              <div class="project-card-actions">
+                <a
+                  href="https://github.com/Eraysame/dashboard"
+                  class="btn-p btn-p-ghost btn-p-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <i class="bi bi-github" aria-hidden="true"></i>
+                  GitHub
+                </a>
+                <a
+                  href="https://demo.example.com/dashboard"
+                  class="btn-p btn-p-primary btn-p-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Live Demo
+                  <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 — AI Python -->
+          <article
+            class="project-card"
+            data-categories="ai python"
+            data-tilt
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="project-card-media">
+              <div class="project-card-image">
+                <i class="bi bi-image" aria-hidden="true"></i>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h2 class="project-card-title">ML Image Classifier</h2>
+              <p class="project-card-desc">
+                Deep learning model for image classification with a Flask web
+                interface. Achieved 94% accuracy on custom dataset with transfer
+                learning.
+              </p>
+              <div class="project-card-stack">
+                <span class="project-tech-badge project-tech-badge-accent">Python</span>
+                <span class="project-tech-badge">TensorFlow</span>
+                <span class="project-tech-badge">Flask</span>
+                <span class="project-tech-badge">OpenCV</span>
+              </div>
+              <div class="project-card-actions">
+                <a
+                  href="https://github.com/Eraysame/ml-classifier"
+                  class="btn-p btn-p-ghost btn-p-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <i class="bi bi-github" aria-hidden="true"></i>
+                  GitHub
+                </a>
+                <a
+                  href="https://demo.example.com/ml"
+                  class="btn-p btn-p-primary btn-p-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Live Demo
+                  <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6 — Web Backend JS -->
+          <article
+            class="project-card"
+            data-categories="web backend javascript"
+            data-tilt
+            data-aos="fade-up"
+            data-aos-delay="250"
+          >
+            <div class="project-card-media">
+              <div class="project-card-image">
+                <i class="bi bi-chat-dots" aria-hidden="true"></i>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h2 class="project-card-title">Real-Time Chat App</h2>
+              <p class="project-card-desc">
+                Multi-room chat application with WebSocket messaging, typing
+                indicators, read receipts, and file sharing. Supports 500+
+                concurrent users.
+              </p>
+              <div class="project-card-stack">
+                <span class="project-tech-badge project-tech-badge-accent">React</span>
+                <span class="project-tech-badge">Socket.io</span>
+                <span class="project-tech-badge">Redis</span>
+                <span class="project-tech-badge">Node.js</span>
+              </div>
+              <div class="project-card-actions">
+                <a
+                  href="https://github.com/Eraysame/chat-app"
+                  class="btn-p btn-p-ghost btn-p-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <i class="bi bi-github" aria-hidden="true"></i>
+                  GitHub
+                </a>
+                <a
+                  href="https://demo.example.com/chat"
+                  class="btn-p btn-p-primary btn-p-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Live Demo
+                  <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Empty state -->
+          <div class="project-gallery-empty" data-project-empty>
+            <i class="bi bi-inbox" aria-hidden="true"></i>
+            <p class="text-body">No projects match this filter.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
+    <div class="page-loader" data-page-loader role="status" aria-label="Loading"><div class="page-loader-spinner" aria-hidden="true"></div></div>
+    <button type="button" class="back-to-top" data-back-to-top aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+    <footer class="site-footer" role="contentinfo">
+      <div class="container-portfolio">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="footer-brand-name"><span class="navbar-p-brand-dot" aria-hidden="true"></span>Abdiqani</a>
+            <p class="footer-brand-desc">Software engineer building elegant, high-performance web applications.</p>
+          </div>
+          <nav aria-label="Footer navigation">
+            <h2 class="footer-heading">Navigation</h2>
+            <ul class="footer-nav-list">
+              <li><a href="index.html" class="footer-nav-link">Home</a></li>
+              <li><a href="about.html" class="footer-nav-link">About</a></li>
+              <li><a href="projects.html" class="footer-nav-link">Projects</a></li>
+              <li><a href="contact.html" class="footer-nav-link">Contact</a></li>
+            </ul>
+          </nav>
+          <div class="footer-connect">
+            <h2 class="footer-heading">Connect</h2>
+            <div class="footer-social">
+              <a href="https://github.com/Eraysame" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+              <a href="https://www.linkedin.com/in/abdiqani-ismail-23aa45231/" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+              <a href="https://wa.me/252634694560" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+              <a href="mailto:Cabdiqani.dev@gmail.com" class="footer-social-link" aria-label="Email"><i class="bi bi-envelope" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="footer-copyright">&copy; 2026 <a href="index.html">Abdiqani I. Hussein</a>. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"CollectionPage","name":"Projects by Abdiqani I. Hussein","url":"https://eraysame.github.io/projects.html","description":"Software engineering projects portfolio"}
+    </script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/countup.js@2.8.0/dist/countUp.umd.js"></script>
+
+    <script type="module" src="assets/js/main.js"></script>
+  </body>
+</html>
