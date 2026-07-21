@@ -104,7 +104,7 @@ const Contact = (() => {
    * Handle form submission.
    * @param {Event} e
    */
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     const form = e.target;
     hideAlerts(form);
@@ -125,13 +125,49 @@ const Contact = (() => {
       return;
     }
 
-    /* Simulate successful submission — replace with real backend/API */
-    showAlert("success", form);
-    form.reset();
-    fields.forEach(clearFieldError);
+    const submitBtn = form.querySelector('button[type="submit"]');
+    const originalBtnHTML = submitBtn ? submitBtn.innerHTML : "";
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = 'Sending... <i class="bi bi-arrow-repeat animate-spin"></i>';
+    }
 
-    const successEl = form.querySelector(SUCCESS_SELECTOR);
-    successEl?.focus();
+    try {
+      const formData = {
+        name: form.name ? form.name.value : "",
+        email: form.email ? form.email.value : "",
+        subject: form.subject ? form.subject.value : "New Portfolio Contact Submission",
+        message: form.message ? form.message.value : "",
+        _template: "table",
+        _captcha: "false"
+      };
+
+      const response = await fetch("https://formsubmit.co/ajax/Cabdiqani.dev@gmail.com", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Accept": "application/json"
+        },
+        body: JSON.stringify(formData)
+      });
+
+      if (response.ok) {
+        showAlert("success", form);
+        form.reset();
+        fields.forEach(clearFieldError);
+        const successEl = form.querySelector(SUCCESS_SELECTOR);
+        successEl?.focus();
+      } else {
+        showAlert("error", form);
+      }
+    } catch (err) {
+      showAlert("error", form);
+    } finally {
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalBtnHTML;
+      }
+    }
   };
 
   /**

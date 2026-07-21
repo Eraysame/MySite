@@ -145,14 +145,18 @@
           <h2 class="contact-form-title">Send a Message</h2>
           <p class="contact-form-desc">Fill out the form below and I'll get back to you as soon as possible.</p>
 
-          <form data-contact-form novalidate>
+          <form action="https://formsubmit.co/Cabdiqani.dev@gmail.com" method="POST" data-contact-form novalidate>
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_next" value="https://eraysame.github.io/contact.html" />
+
             <div class="form-alert form-alert-success" data-form-success role="alert" tabindex="-1">
               <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
-              <span>Thank you! Your message has been sent successfully.</span>
+              <span>Thank you! Your message has been sent directly to Cabdiqani.dev@gmail.com.</span>
             </div>
             <div class="form-alert form-alert-error" data-form-error role="alert">
               <i class="bi bi-exclamation-circle-fill" aria-hidden="true"></i>
-              <span>Please fix the errors below and try again.</span>
+              <span>An error occurred or fields are invalid. Please try again or email directly at Cabdiqani.dev@gmail.com.</span>
             </div>
 
             <div class="form-group">
