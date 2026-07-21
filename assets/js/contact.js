@@ -101,6 +101,22 @@ const Contact = (() => {
   };
 
   /**
+   * Escape and sanitize string inputs against XSS script injection.
+   * @param {string} str
+   * @returns {string}
+   */
+  const sanitize = (str) => {
+    if (typeof str !== "string") return "";
+    return str
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#x27;")
+      .replace(/\//g, "&#x2F;");
+  };
+
+  /**
    * Handle form submission.
    * @param {Event} e
    */
@@ -108,6 +124,13 @@ const Contact = (() => {
     e.preventDefault();
     const form = e.target;
     hideAlerts(form);
+
+    // Anti-spam Honeypot Check
+    if (form._honey && form._honey.value) {
+      showAlert("success", form);
+      form.reset();
+      return;
+    }
 
     const fields = [...form.querySelectorAll("input, textarea")].filter(
       (f) => f.name && rules[f.name]
@@ -134,12 +157,11 @@ const Contact = (() => {
 
     try {
       const formData = {
-        name: form.name ? form.name.value : "",
-        email: form.email ? form.email.value : "",
-        subject: form.subject ? form.subject.value : "New Portfolio Contact Submission",
-        message: form.message ? form.message.value : "",
-        _template: "table",
-        _captcha: "false"
+        name: sanitize(form.name ? form.name.value : ""),
+        email: sanitize(form.email ? form.email.value : ""),
+        subject: sanitize(form.subject ? form.subject.value : "New Portfolio Contact Submission"),
+        message: sanitize(form.message ? form.message.value : ""),
+        _template: "table"
       };
 
       const response = await fetch("https://formsubmit.co/ajax/Cabdiqani.dev@gmail.com", {
