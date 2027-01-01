@@ -106,14 +106,6 @@
             >
               <i class="bi bi-moon-fill" aria-hidden="true"></i>
             </button>
-            <a
-              href="resume/resume.pdf"
-              class="btn-p btn-p-outline btn-p-sm navbar-p-resume"
-              download
-            >
-              <i class="bi bi-download" aria-hidden="true"></i>
-              Resume
-            </a>
           </div>
         </div>
       </nav>
@@ -170,10 +162,10 @@
           <button
             type="button"
             class="project-filter-btn"
-            data-project-filter="ai"
+            data-project-filter="mobile"
             aria-pressed="false"
           >
-            AI
+            Mobile
           </button>
           <button
             type="button"
@@ -194,366 +186,141 @@
         </div>
 
         <p class="project-results" data-project-count aria-live="polite">
-          6 projects
+          5 projects
         </p>
         <!-- Gallery -->
         <div class="project-gallery" data-project-gallery>
-          <!-- Project 1: AI SaaS Platform -->
-          <article
-            class="project-card featured"
-            data-categories="ai python web"
-            data-tilt
-            data-aos="fade-up"
-            data-aos-delay="0"
-          >
+          <article class="project-card featured" data-categories="web backend python javascript" data-tilt data-aos="fade-up" data-aos-delay="0">
             <div class="project-card-media">
-              <div class="mock-window-bar">
-                <div class="mock-window-dots">
-                  <span class="mock-dot red"></span>
-                  <span class="mock-dot yellow"></span>
-                  <span class="mock-dot green"></span>
-                </div>
-                <div class="mock-window-title">
-                  <i class="bi bi-robot"></i> AI SaaS Platform
-                </div>
-                <span class="mock-badge-pill"><i class="bi bi-sparkles"></i> AI Engine</span>
-              </div>
               <div class="project-card-image-wrap">
-                <img src="assets/images/project-ai-saas.png" alt="AI SaaS Platform UI Screenshot" class="project-card-img" loading="lazy" />
+                <img src="assets/images/project-smartmenu.png" alt="SmartMenu project image" class="project-card-img" loading="lazy" />
               </div>
-              <span class="project-card-featured">
-                <i class="bi bi-star-fill" aria-hidden="true"></i>
-                Featured
-              </span>
             </div>
             <div class="project-card-body">
-              <div class="project-category-badge badge-ai">
-                <i class="bi bi-robot"></i> AI &amp; Machine Learning
-              </div>
-              <h2 class="project-card-title">AI SaaS Platform</h2>
-              <p class="project-card-desc">
-                Next-gen artificial intelligence SaaS platform delivering automated content generation, RAG document search pipelines, and intelligent API workflows with real-time analytics.
-              </p>
+              <div class="project-category-badge"><i class="bi bi-qr-code" aria-hidden="true"></i> Restaurants</div>
+              <h2 class="project-card-title">SmartMenu</h2>
+              <p class="project-card-desc">QR ordering for restaurants and hotels. Guests order from their table, and staff run service from one screen.</p>
               <div class="project-features-grid">
-                <div class="project-feature-item"><i class="bi bi-check-circle-fill"></i> RAG Vector Search</div>
-                <div class="project-feature-item"><i class="bi bi-check-circle-fill"></i> Automated Workflows</div>
-                <div class="project-feature-item"><i class="bi bi-check-circle-fill"></i> Live Analytics</div>
+                <div class="project-feature-item"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Table ordering</div>
+                <div class="project-feature-item"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Live order queue</div>
+                <div class="project-feature-item"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Venue branding</div>
               </div>
               <div class="project-card-stack">
-                <span class="project-tech-badge project-tech-badge-accent">Python</span>
-                <span class="project-tech-badge">FastAPI</span>
-                <span class="project-tech-badge">Next.js</span>
-                <span class="project-tech-badge">OpenAI</span>
-                <span class="project-tech-badge">PostgreSQL</span>
-              </div>
-              <div class="project-card-actions">
-                <a
-                  href="https://github.com/Eraysame/ai-saas-platform"
-                  class="btn-p btn-p-primary btn-p-sm w-100 justify-content-center"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <i class="bi bi-github" aria-hidden="true"></i>
-                  <span>View Code on GitHub</span>
-                  <i class="bi bi-arrow-right" aria-hidden="true"></i>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 2: Enterprise ERP System -->
-          <article
-            class="project-card featured"
-            data-categories="web backend javascript"
-            data-tilt
-            data-aos="fade-up"
-            data-aos-delay="50"
-          >
-            <div class="project-card-media">
-              <div class="mock-window-bar">
-                <div class="mock-window-dots">
-                  <span class="mock-dot red"></span>
-                  <span class="mock-dot yellow"></span>
-                  <span class="mock-dot green"></span>
-                </div>
-                <div class="mock-window-title">
-                  <i class="bi bi-building"></i> Enterprise ERP System
-                </div>
-                <span class="mock-badge-pill badge-erp"><i class="bi bi-building"></i> Enterprise</span>
-              </div>
-              <div class="project-card-image-wrap">
-                <img src="assets/images/project-erp.png" alt="Enterprise ERP System UI Screenshot" class="project-card-img" loading="lazy" />
-              </div>
-              <span class="project-card-featured">
-                <i class="bi bi-star-fill" aria-hidden="true"></i>
-                Featured
-              </span>
-            </div>
-            <div class="project-card-body">
-              <div class="project-category-badge badge-erp">
-                <i class="bi bi-buildings"></i> Enterprise Architecture
-              </div>
-              <h2 class="project-card-title">Enterprise ERP System</h2>
-              <p class="project-card-desc">
-                Robust enterprise resource planning suite managing financial accounting, multi-warehouse inventory, human resources, payroll, and interactive executive reporting dashboards.
-              </p>
-              <div class="project-features-grid">
-                <div class="project-feature-item"><i class="bi bi-check-circle-fill"></i> Financial Accounting</div>
-                <div class="project-feature-item"><i class="bi bi-check-circle-fill"></i> Inventory &amp; Logistics</div>
-                <div class="project-feature-item"><i class="bi bi-check-circle-fill"></i> Payroll &amp; HR Suite</div>
-              </div>
-              <div class="project-card-stack">
-                <span class="project-tech-badge project-tech-badge-accent">TypeScript</span>
-                <span class="project-tech-badge">Node.js</span>
+                <span class="project-tech-badge">Django REST Framework</span>
                 <span class="project-tech-badge">React</span>
                 <span class="project-tech-badge">PostgreSQL</span>
-                <span class="project-tech-badge">Docker</span>
               </div>
               <div class="project-card-actions">
-                <a
-                  href="https://github.com/Eraysame/enterprise-erp-system"
-                  class="btn-p btn-p-primary btn-p-sm w-100 justify-content-center"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <i class="bi bi-github" aria-hidden="true"></i>
-                  <span>View Code on GitHub</span>
-                  <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                <a href="https://github.com/Eraysame/Eraysame/blob/main/case-studies/smartmenu.md" class="btn-p btn-p-primary btn-p-sm w-100 justify-content-center" target="_blank" rel="noopener noreferrer">
+                  <span>Read the SmartMenu case study</span>
                 </a>
               </div>
             </div>
           </article>
-
-          <!-- Project 3: School Management System -->
-          <article
-            class="project-card"
-            data-categories="web backend javascript"
-            data-tilt
-            data-aos="fade-up"
-            data-aos-delay="100"
-          >
+          <article class="project-card featured" data-categories="web backend python" data-tilt data-aos="fade-up" data-aos-delay="100">
             <div class="project-card-media">
-              <div class="mock-window-bar">
-                <div class="mock-window-dots">
-                  <span class="mock-dot red"></span>
-                  <span class="mock-dot yellow"></span>
-                  <span class="mock-dot green"></span>
-                </div>
-                <div class="mock-window-title">
-                  <i class="bi bi-mortarboard-fill"></i> School Management System
-                </div>
-                <span class="mock-badge-pill badge-school"><i class="bi bi-mortarboard-fill"></i> EdTech</span>
-              </div>
               <div class="project-card-image-wrap">
-                <img src="assets/images/project-school.png" alt="School Management System UI Screenshot" class="project-card-img" loading="lazy" />
+                <img src="assets/images/project-nexify.png" alt="Nexify project image" class="project-card-img" loading="lazy" />
               </div>
             </div>
             <div class="project-card-body">
-              <div class="project-category-badge badge-school">
-                <i class="bi bi-mortarboard"></i> Academic &amp; Education
-              </div>
-              <h2 class="project-card-title">School Management System</h2>
-              <p class="project-card-desc">
-                Comprehensive educational institution portal for student attendance, grade tracking, automated fee billing, course scheduling, and teacher-parent communication portals.
-              </p>
+              <div class="project-category-badge"><i class="bi bi-mortarboard" aria-hidden="true"></i> Education</div>
+              <h2 class="project-card-title">Nexify</h2>
+              <p class="project-card-desc">A learning platform with courses, quizzes, graded assignments, manual payment approval and certificates.</p>
               <div class="project-features-grid">
-                <div class="project-feature-item"><i class="bi bi-check-circle-fill"></i> Attendance &amp; Grading</div>
-                <div class="project-feature-item"><i class="bi bi-check-circle-fill"></i> Automated Billing</div>
-                <div class="project-feature-item"><i class="bi bi-check-circle-fill"></i> Parent Portal</div>
+                <div class="project-feature-item"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Graded assignments</div>
+                <div class="project-feature-item"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Private messaging</div>
+                <div class="project-feature-item"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Verifiable certificates</div>
               </div>
               <div class="project-card-stack">
-                <span class="project-tech-badge project-tech-badge-accent">JavaScript</span>
-                <span class="project-tech-badge">PHP / Laravel</span>
-                <span class="project-tech-badge">MySQL</span>
-                <span class="project-tech-badge">Bootstrap 5</span>
-              </div>
-              <div class="project-card-actions">
-                <a
-                  href="https://github.com/Eraysame/school-management-system"
-                  class="btn-p btn-p-primary btn-p-sm w-100 justify-content-center"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <i class="bi bi-github" aria-hidden="true"></i>
-                  <span>View Code on GitHub</span>
-                  <i class="bi bi-arrow-right" aria-hidden="true"></i>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 4: Cloud Project Management Platform -->
-          <article
-            class="project-card"
-            data-categories="web backend javascript"
-            data-tilt
-            data-aos="fade-up"
-            data-aos-delay="150"
-          >
-            <div class="project-card-media">
-              <div class="mock-window-bar">
-                <div class="mock-window-dots">
-                  <span class="mock-dot red"></span>
-                  <span class="mock-dot yellow"></span>
-                  <span class="mock-dot green"></span>
-                </div>
-                <div class="mock-window-title">
-                  <i class="bi bi-cloud-arrow-up-fill"></i> Cloud Project Management
-                </div>
-                <span class="mock-badge-pill badge-cloud"><i class="bi bi-kanban"></i> Productivity</span>
-              </div>
-              <div class="project-card-image-wrap">
-                <img src="assets/images/project-cloud.png" alt="Cloud Project Management Platform UI Screenshot" class="project-card-img" loading="lazy" />
-              </div>
-            </div>
-            <div class="project-card-body">
-              <div class="project-category-badge badge-cloud">
-                <i class="bi bi-cloud-arrow-up"></i> Cloud Workspace
-              </div>
-              <h2 class="project-card-title">Cloud Project Management Platform</h2>
-              <p class="project-card-desc">
-                Collaborative real-time project management application featuring interactive Kanban boards, Gantt timeline views, automated task routing, and team productivity metrics.
-              </p>
-              <div class="project-features-grid">
-                <div class="project-feature-item"><i class="bi bi-check-circle-fill"></i> Real-Time Kanban</div>
-                <div class="project-feature-item"><i class="bi bi-check-circle-fill"></i> Gantt Timelines</div>
-                <div class="project-feature-item"><i class="bi bi-check-circle-fill"></i> Team Collaboration</div>
-              </div>
-              <div class="project-card-stack">
-                <span class="project-tech-badge project-tech-badge-accent">React</span>
-                <span class="project-tech-badge">Node.js</span>
-                <span class="project-tech-badge">Socket.io</span>
-                <span class="project-tech-badge">Redis</span>
-                <span class="project-tech-badge">AWS S3</span>
-              </div>
-              <div class="project-card-actions">
-                <a
-                  href="https://github.com/Eraysame/cloud-project-management"
-                  class="btn-p btn-p-primary btn-p-sm w-100 justify-content-center"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <i class="bi bi-github" aria-hidden="true"></i>
-                  <span>View Code on GitHub</span>
-                  <i class="bi bi-arrow-right" aria-hidden="true"></i>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 5: Hospital Information System (HIS) -->
-          <article
-            class="project-card"
-            data-categories="web backend python"
-            data-tilt
-            data-aos="fade-up"
-            data-aos-delay="200"
-          >
-            <div class="project-card-media">
-              <div class="mock-window-bar">
-                <div class="mock-window-dots">
-                  <span class="mock-dot red"></span>
-                  <span class="mock-dot yellow"></span>
-                  <span class="mock-dot green"></span>
-                </div>
-                <div class="mock-window-title">
-                  <i class="bi bi-hospital"></i> Hospital Information System
-                </div>
-                <span class="mock-badge-pill badge-hospital"><i class="bi bi-shield-lock-fill"></i> Healthcare</span>
-              </div>
-              <div class="project-card-image-wrap">
-                <img src="assets/images/project-hospital.png" alt="Hospital Information System UI Screenshot" class="project-card-img" loading="lazy" />
-              </div>
-            </div>
-            <div class="project-card-body">
-              <div class="project-category-badge badge-hospital">
-                <i class="bi bi-hospital"></i> Healthcare &amp; Medical
-              </div>
-              <h2 class="project-card-title">Hospital Information System (HIS)</h2>
-              <p class="project-card-desc">
-                Secure healthcare administration system handling electronic medical records (EMR), doctor appointment scheduling, pharmacy inventory, and lab test order management.
-              </p>
-              <div class="project-features-grid">
-                <div class="project-feature-item"><i class="bi bi-check-circle-fill"></i> EMR Record Suite</div>
-                <div class="project-feature-item"><i class="bi bi-check-circle-fill"></i> Doctor Appointments</div>
-                <div class="project-feature-item"><i class="bi bi-check-circle-fill"></i> Pharmacy &amp; Labs</div>
-              </div>
-              <div class="project-card-stack">
-                <span class="project-tech-badge project-tech-badge-accent">Python</span>
                 <span class="project-tech-badge">Django</span>
                 <span class="project-tech-badge">PostgreSQL</span>
-                <span class="project-tech-badge">Redis</span>
-                <span class="project-tech-badge">Docker</span>
+                <span class="project-tech-badge">Bootstrap</span>
               </div>
               <div class="project-card-actions">
-                <a
-                  href="https://github.com/Eraysame/hospital-information-system"
-                  class="btn-p btn-p-primary btn-p-sm w-100 justify-content-center"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <i class="bi bi-github" aria-hidden="true"></i>
-                  <span>View Code on GitHub</span>
-                  <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                <a href="https://github.com/Eraysame/Eraysame/blob/main/case-studies/nexify.md" class="btn-p btn-p-primary btn-p-sm w-100 justify-content-center" target="_blank" rel="noopener noreferrer">
+                  <span>Read the Nexify case study</span>
                 </a>
               </div>
             </div>
           </article>
-
-          <!-- Project 6: Learning Management System (LMS) -->
-          <article
-            class="project-card"
-            data-categories="web backend javascript"
-            data-tilt
-            data-aos="fade-up"
-            data-aos-delay="250"
-          >
+          <article class="project-card" data-categories="web backend python" data-tilt data-aos="fade-up" data-aos-delay="0">
             <div class="project-card-media">
-              <div class="mock-window-bar">
-                <div class="mock-window-dots">
-                  <span class="mock-dot red"></span>
-                  <span class="mock-dot yellow"></span>
-                  <span class="mock-dot green"></span>
-                </div>
-                <div class="mock-window-title">
-                  <i class="bi bi-journal-bookmark-fill"></i> Learning Management System
-                </div>
-                <span class="mock-badge-pill badge-lms"><i class="bi bi-award-fill"></i> E-Learning</span>
-              </div>
               <div class="project-card-image-wrap">
-                <img src="assets/images/project-lms.png" alt="Learning Management System UI Screenshot" class="project-card-img" loading="lazy" />
+                <img src="assets/images/project-eduplan.png" alt="EduPlan project image" class="project-card-img" loading="lazy" />
               </div>
             </div>
             <div class="project-card-body">
-              <div class="project-category-badge badge-lms">
-                <i class="bi bi-journal-bookmark-fill"></i> Online Academy &amp; LMS
-              </div>
-              <h2 class="project-card-title">Learning Management System (LMS)</h2>
-              <p class="project-card-desc">
-                Feature-rich online learning platform with video streaming, interactive quizzes, automated certificate generation, student progress analytics, and discussion forums.
-              </p>
+              <div class="project-category-badge"><i class="bi bi-building" aria-hidden="true"></i> Education</div>
+              <h2 class="project-card-title">EduPlan</h2>
+              <p class="project-card-desc">School management for more than one school: lesson planning, attendance and finance in one place.</p>
               <div class="project-features-grid">
-                <div class="project-feature-item"><i class="bi bi-check-circle-fill"></i> Video Streaming</div>
-                <div class="project-feature-item"><i class="bi bi-check-circle-fill"></i> Auto Certificates</div>
-                <div class="project-feature-item"><i class="bi bi-check-circle-fill"></i> Progress Analytics</div>
+                <div class="project-feature-item"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Attendance</div>
+                <div class="project-feature-item"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Invoices and payroll</div>
+                <div class="project-feature-item"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Lesson plans</div>
               </div>
               <div class="project-card-stack">
-                <span class="project-tech-badge project-tech-badge-accent">Next.js</span>
-                <span class="project-tech-badge">TypeScript</span>
-                <span class="project-tech-badge">Prisma</span>
+                <span class="project-tech-badge">Django</span>
                 <span class="project-tech-badge">PostgreSQL</span>
-                <span class="project-tech-badge">Stripe</span>
+                <span class="project-tech-badge">SQLite</span>
               </div>
               <div class="project-card-actions">
-                <a
-                  href="https://github.com/Eraysame/learning-management-system"
-                  class="btn-p btn-p-primary btn-p-sm w-100 justify-content-center"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <i class="bi bi-github" aria-hidden="true"></i>
-                  <span>View Code on GitHub</span>
-                  <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                <a href="https://github.com/Eraysame/Eraysame/blob/main/case-studies/eduplan.md" class="btn-p btn-p-primary btn-p-sm w-100 justify-content-center" target="_blank" rel="noopener noreferrer">
+                  <span>Read the EduPlan case study</span>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-categories="web backend python" data-tilt data-aos="fade-up" data-aos-delay="0">
+            <div class="project-card-media">
+              <div class="project-card-image-wrap">
+                <img src="assets/images/project-ihsan.png" alt="Ihsan Project project image" class="project-card-img" loading="lazy" />
+              </div>
+            </div>
+            <div class="project-card-body">
+              <div class="project-category-badge"><i class="bi bi-shop" aria-hidden="true"></i> Retail</div>
+              <h2 class="project-card-title">Ihsan Project</h2>
+              <p class="project-card-desc">A stationery management system for stock, orders, custom printing jobs, debts and reports.</p>
+              <div class="project-features-grid">
+                <div class="project-feature-item"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Stock control</div>
+                <div class="project-feature-item"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Printing work orders</div>
+                <div class="project-feature-item"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Customer debts</div>
+              </div>
+              <div class="project-card-stack">
+                <span class="project-tech-badge">Django</span>
+                <span class="project-tech-badge">Bootstrap</span>
+                <span class="project-tech-badge">PostgreSQL</span>
+              </div>
+              <div class="project-card-actions">
+                <a href="https://github.com/Eraysame/Eraysame/blob/main/case-studies/ihsan-project.md" class="btn-p btn-p-primary btn-p-sm w-100 justify-content-center" target="_blank" rel="noopener noreferrer">
+                  <span>Read the Ihsan Project case study</span>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-categories="mobile backend javascript" data-tilt data-aos="fade-up" data-aos-delay="100">
+            <div class="project-card-media">
+              <div class="project-card-image-wrap">
+                <img src="assets/images/project-gurilink.png" alt="GuriLink project image" class="project-card-img" loading="lazy" />
+              </div>
+            </div>
+            <div class="project-card-body">
+              <div class="project-category-badge"><i class="bi bi-house-door" aria-hidden="true"></i> Property</div>
+              <h2 class="project-card-title">GuriLink</h2>
+              <p class="project-card-desc">A marketplace for renting and buying homes in Hargeisa and Mogadishu. In development.</p>
+              <div class="project-features-grid">
+                <div class="project-feature-item"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Moderated listings</div>
+                <div class="project-feature-item"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Agency portfolios</div>
+                <div class="project-feature-item"><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Offline city maps</div>
+              </div>
+              <div class="project-card-stack">
+                <span class="project-tech-badge">Flutter</span>
+                <span class="project-tech-badge">Node.js</span>
+                <span class="project-tech-badge">SQLite</span>
+              </div>
+              <div class="project-card-actions">
+                <a href="https://github.com/Eraysame/Eraysame/blob/main/case-studies/gurilink.md" class="btn-p btn-p-primary btn-p-sm w-100 justify-content-center" target="_blank" rel="noopener noreferrer">
+                  <span>Read the GuriLink case study</span>
                 </a>
               </div>
             </div>
